@@ -18,6 +18,7 @@
   "environmentVariables": [
     "CORE_BASE_URL",
     "CORE_SHARED_TOKEN",
+    "LAW_API_OC",
     "OPENAI_API_KEY",
     "OPENAI_MODEL",
     "JWT_ISSUER_URI",
